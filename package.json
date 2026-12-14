@@ -79,7 +79,7 @@
     "@civ-clone/base-unit-frigate": "^0.1.0",
     "@civ-clone/base-unit-horseman": "^0.1.0",
     "@civ-clone/base-unit-improvement-fortified": "^0.1.0",
-    "@civ-clone/base-unit-improvement-veteran": "^0.1.0",
+    "@civ-clone/base-unit-improvement-veteran": "^0.2.0",
     "@civ-clone/base-unit-ironclad": "^0.1.0",
     "@civ-clone/base-unit-knight": "^0.1.0",
     "@civ-clone/base-unit-mechanizedinfantry": "^0.1.0",

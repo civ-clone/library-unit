@@ -1,6 +1,6 @@
 {
   "name": "@civ-clone/library-unit",
-  "version": "0.1.17",
+  "version": "0.1.18",
   "repository": "git@github.com:civ-clone/library-unit.git",
   "keywords": [
     "typescript",
@@ -16,6 +16,7 @@
     "ts:compile": "tsc --build tsconfig.json"
   },
   "devDependencies": {
+    "@civ-clone/core-terrain": "^0.1.4",
     "@types/chai": "^4.0",
     "@types/mocha": "^9.0",
     "@types/node": "^14.0.0",
@@ -103,6 +104,7 @@
     "@civ-clone/base-unit-type-worker": "^0.1.0",
     "@civ-clone/base-unit-warrior": "^0.1.0",
     "@civ-clone/core-city": "^0.1.0",
+    "@civ-clone/core-pending-effect": "^0.1.0",
     "@civ-clone/core-player": "^0.1.0",
     "@civ-clone/core-rule": "^0.1.0",
     "@civ-clone/core-tile-improvement": "^0.1.0",

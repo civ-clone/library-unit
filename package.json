@@ -61,7 +61,7 @@
     "@civ-clone/base-unit-action-move": "^0.1.0",
     "@civ-clone/base-unit-action-no-orders": "^0.1.0",
     "@civ-clone/base-unit-action-nuclear-attack": "^0.1.0",
-    "@civ-clone/base-unit-action-pillage": "^0.1.0",
+    "@civ-clone/base-unit-action-pillage": "^0.1.7",
     "@civ-clone/base-unit-action-plant-forest": "^0.1.0",
     "@civ-clone/base-unit-action-sleep": "^0.1.0",
     "@civ-clone/base-unit-action-steal-technology": "^0.1.0",

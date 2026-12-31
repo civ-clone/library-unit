@@ -1,4 +1,8 @@
 import {
+  PendingEffectRegistry,
+  instance as pendingEffectRegistryInstance,
+} from '@civ-clone/core-pending-effect';
+import {
   RuleRegistry,
   instance as ruleRegistryInstance,
 } from '@civ-clone/core-rule/RuleRegistry';
@@ -25,9 +29,18 @@ export class SneakPillage extends Pillage {
     enemy: Player,
     ruleRegistry: RuleRegistry = ruleRegistryInstance,
     tileImprovementRegistry: TileImprovementRegistry = tileImprovementRegistryInstance,
-    turn: Turn = turnInstance
+    turn: Turn = turnInstance,
+    pendingEffects: PendingEffectRegistry = pendingEffectRegistryInstance
   ) {
-    super(from, to, unit, ruleRegistry, tileImprovementRegistry, turn);
+    super(
+      from,
+      to,
+      unit,
+      ruleRegistry,
+      tileImprovementRegistry,
+      turn,
+      pendingEffects
+    );
 
     this._enemy = enemy;
 

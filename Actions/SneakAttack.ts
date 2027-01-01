@@ -20,9 +20,10 @@ export class SneakAttack extends Attack {
     unit: Unit,
     enemy: Player,
     ruleRegistry: RuleRegistry = ruleRegistryInstance,
-    unitRegistry: UnitRegistry = unitRegistryInstance
+    unitRegistry: UnitRegistry = unitRegistryInstance,
+    randomNumberGenerator?: () => number
   ) {
-    super(from, to, unit, ruleRegistry, unitRegistry);
+    super(from, to, unit, ruleRegistry, unitRegistry, randomNumberGenerator);
 
     this._enemy = enemy;
 

@@ -12,7 +12,8 @@ export declare class SneakAttack extends Attack {
     unit: Unit,
     enemy: Player,
     ruleRegistry?: RuleRegistry,
-    unitRegistry?: UnitRegistry
+    unitRegistry?: UnitRegistry,
+    randomNumberGenerator?: () => number
   );
   enemy(): Player;
 }
